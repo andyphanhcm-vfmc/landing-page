@@ -1,0 +1,13 @@
+---
+const items = ["Forex","Commodities","Crypto","Equities","CFD Trading","Fund Management","IB Network","Strategic Advisory","Market Analysis","Guest Speaking"];
+---
+<div class="bg-[#F5C518] overflow-hidden py-2.5 relative">
+  <div class="flex gap-0 animate-ticker whitespace-nowrap">
+    {[...items, ...items].map((item) => (
+      <span class="inline-flex items-center gap-2 px-8 font-condensed text-[0.82rem] tracking-[2px] font-bold uppercase text-[#080808]">
+        {item}
+        <span class="w-1 h-1 rounded-full bg-[#080808] opacity-40"></span>
+      </span>
+    ))}
+  </div>
+</div>

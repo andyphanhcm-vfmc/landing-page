@@ -1,0 +1,50 @@
+---
+const topics = [
+  { icon:"🏦", text:"How CFD Brokers Really Make Money — and What It Means for You" },
+  { icon:"🧠", text:"Trading Psychology: Why Smart People Lose Money in Markets" },
+  { icon:"₿",  text:"Crypto & DeFi: Separating Signal from Noise in Digital Assets" },
+  { icon:"🌐", text:"Fintech & the Future of Retail Trading in Southeast Asia" },
+  { icon:"⚡", text:"Risk Management: The One Skill That Separates Professionals from Gamblers" },
+  { icon:"📉", text:"Macro Drivers of FX & Commodities: Reading the Institutional Flow" },
+  { icon:"🤖", text:"AI & Algorithmic Trading: Opportunities and Traps for the Retail Investor" },
+  { icon:"🇻🇳", text:"Vietnam's Stock Market in 2025: Opportunities, Risks & the Road to Emerging Market Status" },
+];
+---
+<section id="speaking" class="bg-[#0f0f0f] border-t border-[#1e1e1e] py-24 px-15">
+  <div class="grid md:grid-cols-[1.2fr_1fr] gap-20 items-start">
+
+    <!-- Topics list -->
+    <div>
+      <div class="section-eyebrow">
+        <span class="text-[0.68rem] tracking-[4px] uppercase text-[#F5C518] font-semibold">Speaking Topics</span>
+      </div>
+      <h2 class="font-display text-[clamp(2.5rem,5vw,4rem)] leading-[0.95] mb-9">
+        Guest<br><span class="text-[#F5C518]">Speaking</span>
+      </h2>
+
+      <div class="flex flex-col gap-px bg-[#1e1e1e]">
+        {topics.map(t => (
+          <div class="bg-[#141414] px-7 py-5 flex items-center gap-5 hover:bg-[#1a1a1a] transition-colors group">
+            <span class="text-[1.1rem] w-8 text-center shrink-0">{t.icon}</span>
+            <span class="flex-1 text-[0.88rem] text-[#bbb] tracking-[0.5px]">{t.text}</span>
+            <span class="text-[#F5C518] opacity-0 group-hover:opacity-100 transition-opacity text-[0.8rem]">→</span>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <!-- Info + booking CTA -->
+    <div>
+      <p class="text-[#bbb] leading-[1.8] text-[0.92rem] mb-4">Available for conferences, corporate training, university guest lectures, trading expos, podcasts, and media appearances throughout Vietnam and the region. Comfortable in both intimate workshop formats (20–50 attendees) and large-scale keynote settings.</p>
+
+      <p class="text-[#bbb] leading-[1.8] text-[0.92rem] mb-4">All talks are customised to the audience. Practical, data-driven, and built around real trade examples — not theory.</p>
+
+      <div class="mt-8 bg-[rgba(245,197,24,0.07)] border border-[rgba(245,197,24,0.2)] p-7">
+        <h3 class="font-display text-[1.5rem] tracking-wide mb-2.5">Book Anh for Your Event</h3>
+        <p class="text-[0.82rem] text-[#888] mb-5">Include your event date, audience size, and topic preference in your message.</p>
+        <a href="#contact" class="btn-primary">Request Availability →</a>
+      </div>
+    </div>
+
+  </div>
+</section>

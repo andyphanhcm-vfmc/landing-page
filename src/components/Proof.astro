@@ -1,0 +1,53 @@
+---
+const stats = [
+  { icon:"🏆", stat:"15+", label:"Years in Financial Markets" },
+  { icon:"🌏", stat:"20+", label:"Countries Operated In" },
+  { icon:"⭐", stat:"7",   label:"Regulatory Bodies (Broker Partner)" },
+  { icon:"🇻🇳", stat:"3",  label:"VN Exchanges Covered (HOSE, HNX, UPCoM)" },
+];
+const testimonies = [
+  { initials:"TN", name:"Trung N.", role:"Active FX Trader · HCMC",
+    quote:'"Anh\'s advice helped me cut my cost-per-trade by nearly 30% just by restructuring how I access the market. The cashback alone covered my subscription fee within the first month."' },
+  { initials:"LH", name:"Linh H.", role:"Event Director · Fintech Vietnam",
+    quote:'"We invited Anh to speak at our fintech summit and got overwhelmingly positive feedback. His perspective as someone who\'s been on the broker side and the trader side is unique and compelling."' },
+  { initials:"KP", name:"Khoa P.", role:"Retail Trader · Hanoi",
+    quote:'"I had been trading for 3 years with no consistent results. After our advisory session, Anh identified two core issues in my risk management framework and completely changed my approach."' },
+];
+---
+<section id="proof" class="bg-[#080808] border-t border-[#1e1e1e] py-24 px-15">
+  <div class="mb-16">
+    <div class="section-eyebrow">
+      <span class="text-[0.68rem] tracking-[4px] uppercase text-[#F5C518] font-semibold">Track Record</span>
+    </div>
+    <h2 class="font-display text-[clamp(2.5rem,5vw,4rem)] leading-[0.95]">
+      Numbers &<br><span class="text-[#F5C518]">Results</span>
+    </h2>
+  </div>
+
+  <!-- Stats grid -->
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-px bg-[#1e1e1e] mb-15">
+    {stats.map(s => (
+      <div class="bg-[#141414] p-9 text-center">
+        <div class="text-[1.8rem] mb-3">{s.icon}</div>
+        <div class="font-display text-[2.8rem] text-[#F5C518] leading-none tracking-wide">{s.stat}</div>
+        <div class="text-[0.7rem] tracking-[2px] uppercase text-[#888] mt-1.5">{s.label}</div>
+      </div>
+    ))}
+  </div>
+
+  <!-- Testimonials -->
+  <div class="grid md:grid-cols-3 gap-5">
+    {testimonies.map(t => (
+      <div class="testimony-card bg-[#141414] border border-[#1e1e1e] p-7 relative">
+        <p class="text-[0.85rem] text-[#bbb] leading-[1.7] mb-5 pt-4">{t.quote}</p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 bg-[rgba(245,197,24,0.15)] border border-[rgba(245,197,24,0.3)] flex items-center justify-center font-display text-[#F5C518] text-[0.9rem]">{t.initials}</div>
+          <div>
+            <div class="font-condensed text-[0.85rem] font-bold tracking-wide uppercase">{t.name}</div>
+            <div class="text-[0.72rem] text-[#888]">{t.role}</div>
+          </div>
+        </div>
+      </div>
+    ))}
+  </div>
+</section>

@@ -1,0 +1,95 @@
+---
+const options = [
+  { sep: false, text: "Select a service..." },
+  { sep: true,  text: "── Financial Advisory ──" },
+  { sep: false, text: "Financial Advisory — 1:1 Strategy Session" },
+  { sep: false, text: "Financial Advisory — Portfolio Review" },
+  { sep: false, text: "Financial Advisory — Multi-Asset Planning (FX, Commodities, Equities, Crypto)" },
+  { sep: true,  text: "── Fund Management ──" },
+  { sep: false, text: "Fund Management — Managed Trading Account" },
+  { sep: false, text: "Fund Management — Pooled Fund Structure" },
+  { sep: true,  text: "── Cashback / IB Program ──" },
+  { sep: false, text: "Cashback — IB Rebate Enquiry" },
+  { sep: false, text: "Cashback — Broker Account Opening" },
+  { sep: false, text: "Cashback — Referral Partner Enquiry" },
+  { sep: true,  text: "── Guest Speaking ──" },
+  { sep: false, text: "Guest Speaking — Conference / Expo" },
+  { sep: false, text: "Guest Speaking — Corporate Event" },
+  { sep: false, text: "Guest Speaking — University / Workshop" },
+  { sep: true,  text: "── Vietnamese Stock Market ──" },
+  { sep: false, text: "VN Stock Market — Weekly Briefings" },
+  { sep: false, text: "VN Stock Market — 1:1 Portfolio Advisory" },
+  { sep: false, text: "VN Stock Market — Education Workshop" },
+  { sep: false, text: "VN Stock Market — Broker & Custodian Referral" },
+  { sep: true,  text: "── Other ──" },
+  { sep: false, text: "General Enquiry" },
+];
+---
+<section id="contact" class="bg-[#080808] border-t border-[#1e1e1e] py-24 px-15">
+  <div class="grid md:grid-cols-2 gap-20 items-start">
+
+    <!-- Left: info -->
+    <div>
+      <div class="section-eyebrow">
+        <span class="text-[0.68rem] tracking-[4px] uppercase text-[#F5C518] font-semibold">Get in Touch</span>
+      </div>
+      <h2 class="font-display text-[clamp(2.5rem,5vw,4rem)] leading-[0.95] mb-6">
+        Start the<br><span class="text-[#F5C518]">Conversation</span>
+      </h2>
+
+      <p class="text-[#bbb] leading-[1.8] text-[0.95rem] mb-9">Whether you're a beginner looking for direction, an experienced trader wanting to reduce costs and sharpen edge, or an event organiser looking for a credible, engaging speaker — I'd be glad to connect.</p>
+
+      <div class="flex flex-col gap-4">
+        <a href="tel:+84966226722" class="flex items-center gap-4 text-[#bbb] no-underline text-[0.9rem] py-3 border-b border-[#1e1e1e] hover:text-[#F5C518] transition-colors">
+          <span class="text-xl">📞</span> +84 966 226 722
+        </a>
+        <a href="mailto:anh@phananhhcm.com" class="flex items-center gap-4 text-[#bbb] no-underline text-[0.9rem] py-3 border-b border-[#1e1e1e] hover:text-[#F5C518] transition-colors">
+          <span class="text-xl">✉️</span> anh@phananhhcm.com
+        </a>
+        <a href="https://linkedin.com/in/phananhhcm" target="_blank" rel="noopener" class="flex items-center gap-4 text-[#bbb] no-underline text-[0.9rem] py-3 border-b border-[#1e1e1e] hover:text-[#F5C518] transition-colors">
+          <span class="text-xl">💼</span> linkedin.com/in/phananhhcm
+        </a>
+        <div class="flex items-center gap-4 text-[#bbb] text-[0.9rem] py-3 border-b border-[#1e1e1e]">
+          <span class="text-xl">📍</span> Ho Chi Minh City, Vietnam
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: form -->
+    <div class="bg-[#141414] border border-[#1e1e1e] p-8">
+      <div class="grid grid-cols-2 gap-4 mb-4">
+        <div class="flex flex-col gap-1.5">
+          <label class="text-[0.7rem] tracking-[2px] uppercase text-[#888] font-semibold">First Name</label>
+          <input type="text" placeholder="Your name"
+            class="bg-[#0f0f0f] border border-[#1e1e1e] text-[#f0ece0] px-4 py-3 text-[0.88rem] outline-none focus:border-[#F5C518] transition-colors" />
+        </div>
+        <div class="flex flex-col gap-1.5">
+          <label class="text-[0.7rem] tracking-[2px] uppercase text-[#888] font-semibold">Email</label>
+          <input type="email" placeholder="you@example.com"
+            class="bg-[#0f0f0f] border border-[#1e1e1e] text-[#f0ece0] px-4 py-3 text-[0.88rem] outline-none focus:border-[#F5C518] transition-colors" />
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-1.5 mb-4">
+        <label class="text-[0.7rem] tracking-[2px] uppercase text-[#888] font-semibold">I'm Interested In</label>
+        <select class="bg-[#0f0f0f] border border-[#1e1e1e] text-[#bbb] px-4 py-3 text-[0.88rem] outline-none focus:border-[#F5C518] transition-colors appearance-none cursor-pointer"
+          style="background-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23888'/%3E%3C/svg%3E\"); background-repeat: no-repeat; background-position: right 16px center;">
+          {options.map(o => (
+            <option disabled={o.sep} style={o.sep ? "color:#555;font-style:italic" : ""}>{o.text}</option>
+          ))}
+        </select>
+      </div>
+
+      <div class="flex flex-col gap-1.5 mb-4">
+        <label class="text-[0.7rem] tracking-[2px] uppercase text-[#888] font-semibold">Message</label>
+        <textarea rows="5" placeholder="Tell me about your situation and what you're looking for..."
+          class="bg-[#0f0f0f] border border-[#1e1e1e] text-[#f0ece0] px-4 py-3 text-[0.88rem] outline-none focus:border-[#F5C518] transition-colors resize-y font-[Barlow,sans-serif]"></textarea>
+      </div>
+
+      <p class="text-[0.72rem] text-[#555] leading-relaxed mb-4">⚠️ This form is for inquiry purposes only. Nothing on this page constitutes financial advice. All advisory services are subject to a suitability assessment. Past performance is not indicative of future results. Trading involves significant risk of loss.</p>
+
+      <button type="button" class="btn-primary w-full justify-center">Send Message →</button>
+    </div>
+
+  </div>
+</section>

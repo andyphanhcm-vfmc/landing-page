@@ -1,0 +1,43 @@
+---
+const pills = ["Forex / FX","CFD","Gold / XAU","Crude Oil","Crypto","Equities","IB Networks","Risk Mgmt","VN-Index","HNX","VN Stocks"];
+const cards = [
+  { icon:"🏦", title:"Investment Banking",  text:"Structured deals and capital market insight from the institutional side." },
+  { icon:"📈", title:"Active Trader",       text:"Hands-on execution in FX, commodities, crypto and indices." },
+  { icon:"⚙️", title:"Broker Insider",      text:"Senior roles at CFD brokers — knowing how brokers profit, and how you can too." },
+  { icon:"🌏", title:"Community Builder",   text:"Founder of VFMC Trading Community. Facebook Top Rising Creator." },
+];
+---
+<section id="about" class="bg-[#0f0f0f] border-t border-b border-[#1e1e1e] py-24 px-15">
+  <div class="grid md:grid-cols-[1fr_1.2fr] gap-20 items-start">
+
+    <!-- Left -->
+    <div>
+      <div class="section-eyebrow">
+        <span class="text-[0.68rem] tracking-[4px] uppercase text-[#F5C518] font-semibold">About</span>
+      </div>
+      <h2 class="font-display text-[clamp(2.5rem,5vw,4rem)] leading-[0.95] tracking-wide mb-6">
+        Behind the<br><span class="text-[#F5C518]">Curtain</span>
+      </h2>
+
+      <p class="text-[#bbb] leading-[1.8] mb-5 text-[0.95rem]">Most financial educators show you one side of the market. I've been on all sides — as a trader making calls, as an investment banker structuring deals, and as senior staff inside CFD brokerages — meaning I know what happens in the room you're never invited into.</p>
+
+      <p class="text-[#bbb] leading-[1.8] mb-5 text-[0.95rem]">Based in Ho Chi Minh City, I work with individual traders, institutions, and regional communities across Vietnam and Southeast Asia — from raw beginners who need a compass, to experienced traders who need an edge.</p>
+
+      <div class="flex flex-wrap gap-2.5 mt-7">
+        {pills.map(p => <span class="pill">{p}</span>)}
+      </div>
+    </div>
+
+    <!-- Right: 2×2 card grid -->
+    <div class="grid grid-cols-2 gap-px bg-[#1e1e1e]">
+      {cards.map(c => (
+        <div class="bg-[#141414] p-7 hover:bg-[#1a1a1a] transition-colors">
+          <div class="text-[1.4rem] mb-3">{c.icon}</div>
+          <div class="font-condensed text-[0.78rem] tracking-[2px] uppercase text-[#F5C518] mb-2">{c.title}</div>
+          <div class="text-[0.85rem] text-[#888] leading-relaxed">{c.text}</div>
+        </div>
+      ))}
+    </div>
+
+  </div>
+</section>
